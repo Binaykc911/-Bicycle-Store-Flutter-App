@@ -1,8 +1,5 @@
 # -Bicycle-Store-Flutter-App
 The Bicycle Store Flutter app is a mobile application designed to manage bicycle inventory using a local SQLite database. It allows users to easily add new bicycles by entering details such as brand, model, category, and price through a simple form with built-in validation. 
-# Bicycle Store Flutter App
-
-A Flutter mobile application to manage a bicycle store's inventory using a local SQLite database. The app allows users to add, search, view, and delete bicycle records, with details like brand, model, category, and price. It features a clean UI with gradient backgrounds and form validation.
 
 ## Features
 
